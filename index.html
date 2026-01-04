@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رزومه محمد مهدی صالحی گلبار</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+  </head>
+  <body class="light-theme" data-accent="purple">
+    <!-- Control Bar -->
+    <header class="control-bar no-print">
+      <div class="container">
+        <div class="controls-wrapper">
+          <!-- ترتیب دکمه‌ها طبق دستور: اول پرچم، سپس رنگ، تم و پرینت -->
+          <button id="lang-toggle" class="control-btn order-1">
+            <img
+              id="flag-icon"
+              src="https://flagcdn.com/w40/ir.png"
+              alt="Flag"
+            />
+          </button>
+
+          <div class="color-menu-container order-2">
+            <button id="color-menu-btn" class="control-btn" title="رنگ پوسته">
+              <i class="fas fa-palette"></i>
+            </button>
+            <div id="color-dropdown" class="dropdown-content">
+              <div class="color-option" data-color="purple">
+                <span class="dot purple"></span>
+                <span class="lang-text" data-fa="بنفش" data-en="Purple"
+                  >بنفش</span
+                >
+              </div>
+              <div class="color-option" data-color="teal">
+                <span class="dot teal"></span>
+                <span class="lang-text" data-fa="سبز آبی" data-en="Teal"
+                  >سبز آبی</span
+                >
+              </div>
+              <div class="color-option" data-color="navy">
+                <span class="dot navy"></span>
+                <span class="lang-text" data-fa="آبی نفتی" data-en="Navy Blue"
+                  >آبی نفتی</span
+                >
+              </div>
+              <div class="color-option" data-color="amber">
+                <span class="dot amber"></span>
+                <span class="lang-text" data-fa="کهربایی" data-en="Amber"
+                  >کهربایی</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <button
+            id="theme-toggle"
+            class="control-btn order-3"
+            title="حالت شب/روز"
+          >
+            <i class="fas fa-moon"></i>
+          </button>
+
+          <button
+            onclick="window.print()"
+            class="control-btn order-4"
+            title="خروجی PDF"
+          >
+            <i class="fas fa-print"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="resume-paper container">
+      <!-- Header -->
+      <header class="resume-header">
+        <div class="header-info-full">
+          <h2 id="user-name" class="accent-text title-name">
+            محمد مهدی صالحی گلبار
+          </h2>
+          <h3
+            class="sub-title lang-text title-pro"
+            data-fa="Front-End Developer"
+            data-en="Front-End Developer"
+          >
+            Front-End Developer
+          </h3>
+        </div>
+
+        <!-- بخش تماس با خط دیوایدر یکسره طوسی -->
+        <div class="contact-info contact-border-style">
+          <div class="contact-item">
+            <i class="fas fa-phone contact-icon"></i>
+            <span>09389983306</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope contact-icon"></i>
+            <span>msalehigolbar95@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-location-dot contact-icon"></i>
+            <span
+              class="lang-text"
+              data-fa="ایران، البرز"
+              data-en="Iran, Alborz"
+              >ایران، البرز</span
+            >
+          </div>
+        </div>
+      </header>
+
+      <div class="divider"></div>
+
+      <!-- Integrated Profile and Summary -->
+      <section class="integrated-summary">
+        <div class="profile-img-container">
+          <img
+            src="image/f1873cd0-e65d-4d6c-94ec-e4b72e1fac47.png"
+            alt="Mohammad Mehdi Salehi"
+            class="profile-img"
+          />
+        </div>
+        <p
+          class="summary-text lang-text exp"
+          data-fa="توسعه‌دهنده فرانت‌اند با تمرکز بر React و Next.js. مسلط به HTML، CSS و معماری کامپوننت‌محور. دارای تجربه عملی در اتصال فرانت‌اند به بک‌اند و کار با MongoDB. علاقه‌مند به یادگیری مستمر و توسعه استاندارد. علاوه بر توسعه وب، دارای تجربه حرفه‌ای در کار با Matlab در حوزه سیگنال‌های مغزی (EEG)."
+          data-en="Front-End Developer focused on React and Next.js. Proficient in HTML, CSS, and component-based architecture. Experienced in connecting front-end to back-end and working with MongoDB. Professional experience in Matlab for brain signal analysis (EEG)."
+        >
+          توسعه‌دهنده فرانت‌اند با تمرکز بر React و Next.js. مسلط به HTML، CSS و
+          معماری کامپوننت‌محور. دارای تجربه عملی در اتصال فرانت‌اند به بک‌اند و
+          کار با MongoDB. علاقه‌مند به یادگیری مستمر و توسعه استاندارد. علاوه بر
+          توسعه وب، دارای تجربه حرفه‌ای در کار با Matlab در حوزه سیگنال‌های مغزی
+          (EEG).
+        </p>
+      </section>
+
+      <div class="divider-light"></div>
+
+      <!-- Main Layout -->
+      <div class="main-layout">
+        <article class="content-area">
+          <section class="resume-section">
+            <h3
+              class="section-title accent-text lang-text"
+              data-fa="سوابق شغلی"
+              data-en="Job Experience"
+            >
+              سوابق شغلی
+            </h3>
+            <div class="exp-item">
+              <div class="exp-header">
+                <strong
+                  class="lang-text"
+                  data-fa="Front-End Developer – Freelancer"
+                  data-en="Front-End Developer – Freelancer"
+                  >Front-End Developer
+                  <span class="hide">- Freelancer</span></strong
+                >
+                <span
+                  class="date lang-text hide"
+                  data-fa="اسفند 1403 – دی 1404"
+                  data-en="February 2025 – January 2026"
+                  >اسفند 1403 – دی 1404</span
+                >
+              </div>
+              <ul
+                class="exp-list lang-text"
+                data-fa="<li>	طراحی آنلاین شاپ و مدیریت آن توسط پنل ادمین اختصاصی</li><li>	مدیریت عملیات Crud، احراز هویت و مدیریت دیتاها</li> <li>	بهره‌گیری از React برای طراحی کامپوننت‌های پویا</li> <li>	تجربه ی کار با دیتابیس MongoDB</li> <li> Next.js برای مدیریت صفحات و مسیرها (Routing) و سرور ساید رندرینگ (SSR)
+</li> <li>استفاده از پنل پیامکی ملی برای OTP و احراز هویت کاربران</li>"
+                data-en="<li>Developed and maintained an e-commerce platform with a custom admin dashboard</li><li>Managing CRUD operations, authentication, and data management</li> <li>Using React for designing dynamic components</li> <li>Hands-on experience with MongoDB</li> <li>Experience with Next.js for routing, page management, and SSR</li> <li>Experience using the SMS-e Melli panel for OTP verification and user authentication</li>"
+              >
+                <li>طراحی آنلاین شاپ و مدیریت آن توسط پنل ادمین اختصاصی</li>
+                <li>مدیریت عملیات Crud، احراز هویت و مدیریت دیتاها</li>
+                <li>بهره‌گیری از React برای طراحی کامپوننت‌های پویا</li>
+                <li>تجربه ی کار با دیتابیس MongoDB</li>
+                <li>
+                  Next.js برای مدیریت صفحات و مسیرها (Routing) و سرور ساید
+                  رندرینگ (SSR)
+                </li>
+                <li>استفاده از پنل پیامکی ملی برای OTP و احراز هویت کاربران</li>
+              </ul>
+              <ul id="project-link line">
+                <li class="lang-link">
+                  <a href="https://myresumee.ir/" target="_blank">
+                    <i class="fas fa-link"></i>
+                    لینک: پروژه فروشگاه آنلاین با پنل مدیریت
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-header">
+                <strong
+                  class="lang-text"
+                  data-fa="Research Assistant (Matlab) - تمام وقت"
+                  data-en="Research Assistant (MATLAB) - Full-time"
+                  >Research Assistant (Matlab)
+                  <span class="hide">- تمام وقت</span></strong
+                >
+
+                <span
+                  class="date lang-text"
+                  data-fa="فروردین 1403 - مرداد 1403"
+                  data-en="April 2024 - August 2024"
+                  >فروردین 1403 - مرداد 1403</span
+                >
+              </div>
+              <p
+                class="lang-text hide"
+                data-fa="پیشرو صنعت سلامت ایرانیان | البرز"
+                data-en="Pishro Sanat Salamat Iranian | Alborz"
+              >
+                پیشرو صنعت سلامت ایرانیان | البرز
+              </p>
+              <ul
+                class="exp-list lang-text"
+                data-fa="<li>	تحلیل و پردازش سیگنال‌های مغزی (EEG) برای تشخیص و بررسی اختلالات صرع</li> <li>	پاک‌سازی داده‌ها، استخراج ویژگی‌های کلیدی و مصورسازی نتایج</li> <li>	توسعه اسکریپت‌های Matlab برای خودکارسازی تحلیل داده‌ها</li> <li>	همکاری با تیم تحقیق برای بهینه‌سازی روش‌های تشخیصی</li>"
+                data-en="<li>Analysis and processing of EEG brain signals for the detection and investigation of epileptic disorders</li> <li>Data cleaning, key feature extraction, and result visualization</li> <li>Development of Matlab scripts for automated data analysis</li> <li>Collaboration with research team to optimize diagnostic methods</li>"
+              >
+                <li>
+                  تحلیل و پردازش سیگنال‌های مغزی (EEG) برای تشخیص و بررسی
+                  اختلالات صرع
+                </li>
+                <li>
+                  پاک‌سازی داده‌ها، استخراج ویژگی‌های کلیدی و مصورسازی نتایج
+                </li>
+                <li>توسعه اسکریپت‌های Matlab برای خودکارسازی تحلیل داده‌ها</li>
+                <li>همکاری با تیم تحقیق برای بهینه‌سازی روش‌های تشخیصی</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-header">
+                <strong
+                  class="lang-text"
+                  data-fa="Biomedical Engineer (Matlab) - تمام وقت"
+                  data-en="Biomedical Engineer (Matlab) - Full-time"
+                  >Biomedical Engineer (Matlab)
+                  <span class="hide">- تمام وقت</span></strong
+                >
+
+                <span
+                  class="date lang-text"
+                  data-fa="آبان 1401 - اسفند 1402"
+                  data-en="November 2022 - March 2024"
+                  >آبان 1401 - اسفند 1402</span
+                >
+              </div>
+              <p
+                class="lang-text hide"
+                data-fa="پیشرو صنعت سلامت ایرانیان | البرز"
+                data-en="Atiyeh Analyze Tashkhis | Tehran"
+              >
+                آتیه آنالیز تشخیص | تهران
+              </p>
+              <ul
+                class="exp-list lang-text"
+                data-fa="<li>	تحلیل داده‌های خروجی از کیت‌های آزمایشگاهی</li> <li>	پاک‌سازی و فیلترگذاری داده‌ها (Data Cleaning & Filtering)</li> <li>	اعتبارسنجی داده‌ها و بررسی صحت نتایج</li>"
+                data-en="<li>Analysis of output data from laboratory kits</li> <li>Data cleaning and filtering</li> <li>Data validation and result verification</li>"
+              >
+                <li>تحلیل داده‌های خروجی از کیت‌های آزمایشگاهی</li>
+                <li>
+                  پاک‌سازی و فیلترگذاری داده‌ها (Data Cleaning & Filtering)
+                </li>
+                <li>اعتبارسنجی داده‌ها و بررسی صحت نتایج</li>
+              </ul>
+            </div>
+          </section>
+
+          <div class="divider-light"></div>
+
+          <!-- پروژه ها -->
+          <section class="resume-section">
+            <h3
+              class="section-title accent-text lang-text"
+              data-fa="پروژه‌ها"
+              data-en="Projects"
+            >
+              پروژه‌ها
+            </h3>
+            <div class="project-item">
+              <a
+                href="https://github.com/mehdisalehi1994/SampleDigikala.git"
+                target="_blank"
+                class="text-lang dec"
+                data-fa="MiniDigikala | Sample E-Commerce Store"
+                data-en="MiniDigikala | Sample E-Commerce Store"
+                >MiniDigikala | Sample E-Commerce Store</a
+              >
+              <span
+                class="lang-text size"
+                data-fa="متن باز"
+                data-en="Open Source"
+              >
+                متن باز
+              </span>
+              <p
+                class="lang-text exp"
+                data-fa="توسعه یک نسخه نمونه فروشگاه اینترنتی با تعاملات پویا در JavaScript شامل اسلایدر محصولات، منوها و زیرمنوهای تعاملی، تایمر تخفیف، دکمه Back-to-Top، بخش پشتیبانی و Search Box انیمیشنی؛ طراحی اصلی دسکتاپ‌محور با ساختار استاندارد Bootstrap 4 و CSS، با تجربه کاربری مشابه فروشگاه واقعی Digikala."
+                data-en="Developed a prototype e-commerce store with dynamic interactions using JavaScript, including product sliders, interactive menus and submenus, discount timer, Back-to-Top button, support section, and animated search box; desktop-oriented design built with standard Bootstrap 4 and CSS, providing a user experience similar to the real Digikala store."
+              >
+                توسعه یک نسخه نمونه فروشگاه اینترنتی با تعاملات پویا در
+                JavaScript شامل اسلایدر محصولات، منوها و زیرمنوهای تعاملی، تایمر
+                تخفیف، دکمه Back-to-Top، بخش پشتیبانی و Search Box انیمیشنی؛
+                طراحی اصلی دسکتاپ‌محور با ساختار استاندارد Bootstrap 4 و CSS، با
+                تجربه کاربری مشابه فروشگاه واقعی Digikala.
+              </p>
+            </div>
+
+            <br />
+            <div class="project-item">
+              <a
+                href="https://github.com/mehdisalehi1994/ResumeCarDealerShip.git"
+                target="_blank"
+                class="text-lang dec"
+                data-fa="Car Dealership | Static Automotive Website"
+                data-en="Car Dealership | Static Automotive Website"
+                >Car Dealership | Static Automotive Website</a
+              >
+              <span
+                class="lang-text size"
+                data-fa="متن باز"
+                data-en="Open Source"
+              >
+                متن باز
+              </span>
+              <p
+                class="lang-text exp"
+                data-fa="توسعه وب‌سایت فروشگاه خودرو با تمرکز بر طراحی واکنش‌گرا، تجربه کاربری و تعاملات بصری پیشرفته؛ شامل لودینگ صفحه حرفه‌ای، منوی برگری، ویدئو و تصاویر پس‌زمینه با کیفیت بالا (Prompt-Engineered)، بخش‌بندی منظم (Inventory، Features، Gallery، Testimonials) و انیمیشن‌های CSS برای تعاملات کاربر. این پروژه توانایی در طراحی صفحات حرفه‌ای، مدیریت محتوای چندرسانه‌ای و استفاده استاندارد از Bootstrap برای فرانت‌اند حرفه‌ای را نشان می‌دهد."
+                data-en="Developed a car dealership website focused on responsive design, user experience, and advanced visual interactions; featuring professional page loading, burger menu, high-quality background videos and images (Prompt-Engineered), organized sections (Inventory, Features, Gallery, Testimonials), and CSS animations for user interactions. This project demonstrates proficiency in professional page design, multimedia content management, and standard use of Bootstrap for professional front-end development."
+              >
+                توسعه وب‌سایت فروشگاه خودرو با تمرکز بر طراحی واکنش‌گرا، تجربه
+                کاربری و تعاملات بصری پیشرفته؛ شامل لودینگ صفحه حرفه‌ای، منوی
+                برگری، ویدئو و تصاویر پس‌زمینه با کیفیت بالا
+                (Prompt-Engineered)، بخش‌بندی منظم (Inventory، Features،
+                Gallery، Testimonials) و انیمیشن‌های CSS برای تعاملات کاربر. این
+                پروژه توانایی در طراحی صفحات حرفه‌ای، مدیریت محتوای چندرسانه‌ای
+                و استفاده استاندارد از Bootstrap برای فرانت‌اند حرفه‌ای را نشان
+                می‌دهد.
+              </p>
+            </div>
+          </section>
+
+          <!-- افتخارات و گواهینامه ها -->
+          <div class="divider-light"></div>
+
+          <h3
+            class="section-title accent-text lang-text"
+            data-fa="افتخارات و گواهینامه‌ها"
+            data-en="Honors and Certifications"
+          >
+            افتخارات و گواهینامه‌ها
+          </h3>
+          <p
+            class="lang-text exp"
+            data-fa="وسعه و بهینه‌سازی الگوریتم تبدیل سیگنال مغزی (EEG) به سیگنال صوتی در حوزه تشخیص دقیق بیماری‌های عصبی، مبتنی بر تحلیل زمان–فرکانس.<br>
+
+طراحی و پیاده‌سازی ماژول پردازش سیگنال برای افزایش دقت تشخیص و بهبود عملکرد سیستم تشخیصی.
+<br>
+ثبت اختراع در IFIA (International Federation of Inventors’ Associations) سوئیس و کسب مدال برنز در حوزه تشخیص و درمان (۲۰۲۲).<br>
+
+ثبت نام به‌عنوان مخترع رسمی در فهرست مخترعان بین‌المللی IFIA."
+            data-en="Developed and optimized an algorithm for converting EEG brain signals into audio signals to improve the accuracy of neurological disease diagnosis  using time–frequency analysis.<br>
+
+Designed and implemented a signal  processing module to enhance diagnostic precision and system performance.<br>
+
+Registered an invention with IFIA (International Federation of Inventors’ Associations), Switzerland, and awarded a Bronze Medal in the field of diagnosis and treatment (2022).<br>
+
+Officially recognized and listed as an International Inventor by IFIA."
+          >
+            توسعه و بهینه‌سازی الگوریتم تبدیل سیگنال مغزی (EEG) به سیگنال صوتی
+            در حوزه تشخیص دقیق بیماری‌های عصبی، مبتنی بر تحلیل زمان–فرکانس.
+            <br>
+            طراحی و پیاده‌سازی ماژول پردازش سیگنال برای افزایش دقت تشخیص و بهبود
+            عملکرد سیستم تشخیصی.
+            <br>
+            ثبت اختراع در IFIA (International Federation of
+            Inventors’ Associations) سوئیس و کسب مدال برنز در حوزه تشخیص و درمان
+            (۲۰۲۲).
+            <br>
+            ثبت نام به‌عنوان مخترع رسمی در فهرست مخترعان بین‌المللی
+            IFIA.
+          </p>
+           <ul id="project-link line">
+                <li class="lang-link">
+                  <a href="https://ifia.com/ir2022jun1057mxs/" target="_blank">
+                    <i class="fas fa-link"></i>
+                    Certificate of IFIA
+                  </a>
+                </li>
+              </ul>
+        </article>
+
+        <aside class="side-area side">
+          <!-- مهارت ها -->
+
+          <section class="resume-section">
+            <h3
+              class="section-title accent-text lang-text"
+              data-fa="مهارت‌ها"
+              data-en="Skills"
+            >
+              مهارت‌ها
+            </h3>
+            <span class="lang-text tech" data-fa="فنی" data-en="Technical"
+              >فنی</span
+            >
+            <div class="skill-tags">
+              <span>HTML5</span> <span>Css3</span> <span>Flexbox</span>
+              <span>Bootstrap4</span> <span>React</span> <span>Next.js</span>
+              <span>JavaScript</span> <span>Tailwind</span> <span>MongoDB</span>
+              <span>Matlab</span>
+              <p
+                class="lang-text skill-tags tech"
+                data-fa="حرفه ای"
+                data-en="Professional"
+              >
+                حرفه ای
+              </p>
+              <p
+                class="lang-text prof"
+                data-fa="اخلاق کاری و مسئولیت‌پذیری"
+                data-en="Strong work ethic and high level of responsibility"
+              >
+                اخلاق کاری و مسئولیت‌پذیری
+              </p>
+              <p
+                class="lang-text"
+                data-fa="توانایی یادگیری سریع و انطباق با فناوری‌های جدید"
+                data-en="Quick learner with adaptability to new technologies"
+              >
+                توانایی یادگیری سریع و انطباق با فناوری‌های جدید
+              </p>
+              <p
+                class="lang-text"
+                data-fa="حل مسئله و تفکر فنی"
+                data-en="Problem solving and technical thinking"
+              >
+                حل مسئله و تفکر فنی
+              </p>
+              <p
+                class="lang-text"
+                data-fa="مدیریت زمان"
+                data-en="Time management"
+              >
+                مدیریت زمان
+              </p>
+            </div>
+          </section>
+
+          <div class="divider-light"></div>
+
+          <!-- تحصیلات -->
+          <section class="resume-section">
+            <h3
+              class="section-title accent-text lang-text"
+              data-fa="سوابق تحصیلی"
+              data-en="Education"
+            >
+              سوابق تحصیلی
+            </h3>
+            <div class="edu-item">
+              <p
+                class="lang-text"
+                data-fa="دانشگاه آزاد اسلامی "
+                data-en="Islamic Azad University"
+              >
+                دانشگاه آزاد اسلامی
+              </p>
+              <p class="lang-text" data-fa="تهران شمال" data-en="Tehran North">
+                تهران شمال
+              </p>
+              <p
+                class="lang-text font-bold hide"
+                data-fa="کارشناسی ارشد - مهندسی پزشکی بیوالکتریک"
+                data-en="Master’s Degree in Biomedical Engineering (Bioelectric)"
+              >
+                کارشناسی ارشد - مهندسی پزشکی بیوالکتریک
+              </p>
+              <p
+                class="text-sm text-muted lang-text hide"
+                data-fa="1398 - 1401"
+                data-en="2019 - 2022"
+              >
+                1398 - 1401
+              </p>
+            </div>
+
+            <br />
+            <div class="edu-item">
+              <p
+                class="lang-text"
+                data-fa="دانشگاه علمی کاربردی ابن سینا"
+                data-en="Ibn Sina University of Applied Science and Technology"
+              >
+                دانشگاه علمی کاربردی ابن سینا
+              </p>
+              <p class="lang-text" data-fa="تهران" data-en="Tehran">تهران</p>
+              <p
+                class="lang-text font-bold hide"
+                data-fa="کارشناسی - مهندسی تجهیزات آزمایشگاه تشخیص پزشکی"
+                data-en="Bachelor’s Degree in Medical Diagnostic Laboratory Equipment Engineering"
+              >
+                کارشناسی - مهندسی تجهیزات آزمایشگاه تشخیص پزشکی
+              </p>
+              <p
+                class="text-sm text-muted lang-text hide"
+                data-fa="1394 - 1396"
+                data-en="2015 – 2017"
+              >
+                1398 - 1401
+              </p>
+            </div>
+          </section>
+
+          <div class="divider-light"></div>
+
+          <section class="resume-section">
+            <h3
+              class="section-title accent-text lang-text"
+              data-fa="زبان‌ها"
+              data-en="Languages"
+            >
+              زبان‌ها
+            </h3>
+            <p
+              class="lang-text"
+              data-fa="انگلیسی (Upper-Int)"
+              data-en="English (Upper-Int)"
+            >
+              انگلیسی (Upper-Int)
+            </p>
+          </section>
+        </aside>
+      </div>
+      <br />
+      <br />
+      <div class="divider-light"></div>
+
+      <footer class="resume-footer">
+        <div class="social-links-centered no-print">
+          <a href="https://github.com/mehdisalehi1994" target="_blank"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://linkedin.com/in/mehdi-salehi-7556723a1"
+            target="_blank"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="https://t.me/INVMehdi2022" target="_blank"
+            ><i class="fab fa-telegram"></i
+          ></a>
+        </div>
+        <!-- <p class="copyright lang-text" 
+               data-fa="تمامی حقوق و طراحی متعلق به محمد مهدی صالحی گلبار می‌باشد © 1403" 
+               data-en="All rights and design belong to Mohammad Mehdi Salehi Golbar © 2025">
+                تمامی حقوق و طراحی متعلق به محمد مهدی صالحی گلبار می‌باشد © 1403
+            </p> -->
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

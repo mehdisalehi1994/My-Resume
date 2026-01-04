@@ -1,0 +1,53 @@
+/* حذف محدودیت‌های رنگی قدیمی برای همگام‌سازی با تم */
+
+.color-menu-container {
+    position: relative;
+}
+
+.color-menu-container .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 50px;
+    background: var(--paper-bg);
+    border: 1px solid var(--divider);
+    border-radius: 12px;
+    min-width: 150px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    z-index: 2000;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+.color-option {
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    color: var(--text-main);
+    transition: background 0.2s;
+}
+
+.color-option:hover {
+    background: var(--bg-color);
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.purple { background: #6c5ce7; }
+.teal { background: #00b894; }
+.navy { background: #0984e3; }
+.amber { background: #fdcb6e; }
+
+/* آیکون پرچم بدون تغییر رنگ بماند */
+#flag-icon {
+    width: 24px;
+    height: auto;
+    border-radius: 3px;
+}

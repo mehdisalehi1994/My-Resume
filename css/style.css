@@ -1,0 +1,448 @@
+@font-face {
+    font-family: 'IRANSans';
+    src: url('../fonts/IRANSans/IRANSansWeb.woff2') format('woff2'),
+         url('../fonts/IRANSans/IRANSansWeb.woff') format('woff');
+}
+
+:root {
+    --bg-color: #f0f2f5;
+    --paper-bg: #ffffff;
+    --text-main: #1a1a1a;
+    --text-muted: #4a4a4a;
+    --divider: #ecf0f1;
+    --accent-color: #6c5ce7;
+    --icon-general: #4a4a4a; 
+}
+
+body.dark-theme {
+    --bg-color: #1a1a1a;
+    --paper-bg: #242424;
+    --text-main: #dfe6e9;
+    --text-muted: #a4b0be;
+    --divider: #3d3d3d;
+    --icon-general: #ffffff; 
+}
+
+body[data-accent="teal"] { --accent-color: #00b894; }
+body[data-accent="navy"] { --accent-color: #0984e3; }
+body[data-accent="amber"] { --accent-color: #fdcb6e; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'IRANSans', Tahoma, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    transition: all 0.3s ease;
+}
+
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* Control Bar */
+.control-bar {
+    background: var(--paper-bg);
+    padding: 12px 0;
+    position: sticky;
+    top: 0; z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.controls-wrapper { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px;
+}
+
+html[dir="rtl"] .controls-wrapper { justify-content: flex-start; }
+html[dir="ltr"] .controls-wrapper { justify-content: flex-end; }
+
+.control-btn {
+    background: var(--paper-bg);
+    border: 1px solid var(--divider);
+    width: 40px; height: 40px;
+    border-radius: 10px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+}
+
+.control-btn i {
+    color: var(--icon-general) !important;
+}
+
+/* Resume Header */
+.resume-header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    text-decoration: none !important;
+}
+
+/* بخش تماس با خط دیوایدر یکسره */
+.contact-border-style {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 12px;
+    color: var(--icon-general);
+}
+
+html[dir="rtl"] .contact-border-style { border-right: 1px solid #d1d1d1; }
+html[dir="ltr"] .contact-border-style { border-left: 1px solid #d1d1d1; align-items: flex-start; }
+
+.contact-item { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; }
+.contact-icon { color: var(--icon-general); font-size: 0.95rem; width: 18px; text-align: center; }
+
+/* Integrated Profile */
+.integrated-summary { 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 30px; 
+    margin-top: 20px; 
+}
+.profile-img { 
+    width: 110px; 
+    height: auto; 
+    border-radius: 100px; 
+    object-fit: cover; 
+}
+.summary-text { 
+    font-size: 0.9rem; 
+    line-height: 2; 
+    text-align: justify; 
+    flex: 1;
+}
+
+/* --- Section Titles Style --- */
+.section-title {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 30px 0 15px 0;
+    color: var(--text-main);
+}
+
+.section-title::before {
+    content: "";
+    display: inline-block;
+    width: 5px; /* ضخامت خط کنار تیتر */
+    height: 1.2em;
+    background-color: var(--accent-color);
+    user-select: none; /* غیرقابل کپی بودن خط */
+    -webkit-user-select: none;
+}
+
+html[dir="rtl"] .section-title::before {
+    margin-left: 10px;
+}
+
+html[dir="ltr"] .section-title::before {
+    margin-right: 10px;
+}
+
+/* Layout */
+.main-layout { display: grid; gap: 0; }
+html[dir="rtl"] .main-layout { grid-template-columns: 1fr 280px; }
+html[dir="rtl"] .side-area { border-right: 1px solid var(--divider); padding-right: 35px; }
+html[dir="rtl"] .content-area { padding-left: 35px; }
+
+html[dir="ltr"] .main-layout { grid-template-columns: 1fr 280px; }
+html[dir="ltr"] .content-area { order: 1; padding-right: 35px; }
+html[dir="ltr"] .side-area { order: 2; border-left: 1px solid var(--divider); padding-left: 35px; }
+
+.divider { height: 2px; background: var(--accent-color); opacity: 0.1; margin: 15px 0; }
+.divider-light { height: 1px; background: var(--divider); margin: 10px 0; }
+.accent-text { color: var(--accent-color); }
+
+/* Resume Paper */
+.resume-paper {
+    background: var(--paper-bg);
+    margin: 20px auto 50px;
+    padding: 50px 60px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+/* Footer & Social Icons */
+.resume-footer { margin-top: 50px; text-align: center; }
+.social-links-centered { 
+    display: flex; 
+    justify-content: center; 
+    gap: 25px; 
+    margin-bottom: 15px; 
+}
+.social-links-centered a i { 
+    font-size: 1.5rem; 
+    color: var(--icon-general); 
+    transition: 0.3s;
+}
+.resume-footer a i:hover { color: var(--accent-color); }
+
+/* --- بخش اصلاح شده برای نمایش آیکون‌ها در PDF --- */
+@media print {
+    .no-print { display: none !important; }
+    
+    .social-links-centered { 
+        display: flex !important; 
+        justify-content: center !important;
+        margin-top: 20px !important;
+    }
+
+    body { background: #fff !important; color: #000 !important; }
+    .resume-paper { box-shadow: none !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+    .contact-border-style { border-color: #d1d1d1 !important; color: #000 !important; }
+    
+    .contact-icon, .social-links-centered a i { color: #000 !important; }
+    
+    a { text-decoration: none !important; }
+
+    /* اطمینان از چاپ خط کنار تیترها */
+    .section-title::before {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+@media (max-width: 768px) {
+    .integrated-summary { flex-direction: column !important; align-items: center; }
+    .main-layout { grid-template-columns: 1fr !important; }
+    .side-area, .content-area { padding: 0 !important; border: none !important; }
+}
+
+
+.muted {
+  color: #999; /* طوسی کم‌رنگ */
+}
+
+
+
+/* --- بخش سوابق کاری - تراز دقیق عنوان و تاریخ --- */
+.exp-item {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.exp-header {
+    display: flex;
+    justify-content: space-between; /* قرار دادن عنوان در یک سمت و تاریخ در سمت دیگر */
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+/* فلش کنار متن - رنگ طوسی کم‌رنگ */
+.exp-header strong::before {
+    content: "\f105"; /* آیکون فلش FontAwesome */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #d1d1d1; /* طوسی کم‌رنگ */
+    display: inline-block;
+}
+
+/* تراز فلش در حالت راست‌چین (فارسی) */
+html[dir="rtl"] .exp-header strong::before {
+    content: "\f104"; /* فلش رو به چپ برای فارسی */
+    margin-left: 8px;
+}
+
+/* تراز فلش در حالت چپ‌چین (انگلیسی) */
+html[dir="ltr"] .exp-header strong::before {
+    content: "\f105"; /* فلش رو به راست برای انگلیسی */
+    margin-right: 8px;
+}
+
+/* استایل تاریخ - تراز شده در سمت مقابل */
+.exp-header .date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: normal;
+    white-space: nowrap; /* جلوگیری از شکستن خط تاریخ */
+}
+
+/* اطمینان از رنگ متون در دارک مود */
+body.dark-theme .exp-header .date {
+    color: #a4b0be;
+}
+
+/* بقیه استایل‌های لیست سوابق */
+.exp-list {
+    list-style: none;
+    padding: 0;
+    margin: 5px 25px; /* ایجاد فاصله از فلش */
+}
+
+.exp-list li {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    position: relative;
+    margin-bottom: 4px;
+}
+
+.exp-list li::before {
+    content: "•";
+    color: var(--accent-color);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+}
+
+html[dir="rtl"] .exp-list li::before { margin-left: -1em; padding-left: 10px; }
+html[dir="ltr"] .exp-list li::before { margin-right: -1em; padding-right: 10px; }
+
+/* --- پایان اصلاح سوابق کاری --- */
+ 
+
+.skill-tags{
+    margin-top: 10px;
+}
+
+.tech{
+    font-weight: bold;
+}
+.prof{
+    margin-top: 10px;
+}
+
+.hide{
+    color: #828181;
+    font-size: 13px;
+    /* margin-right: 25px!important; */
+}
+
+.dec{
+    text-decoration: none;
+    direction: ltr!important;
+    text-align: left!important;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.size{
+    font-size: 13px;
+    color: #515050;
+    margin-right: 215px;
+    white-space: nowrap;
+}
+
+.side{
+  margin-right: 20px;
+}
+
+.title-name{
+  font-size: 23px;
+}
+
+.line{
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+
+/* ========================= */
+/* ✅ Responsive Fixes Only */
+/* ========================= */
+
+/* --- Tablets & Mobile --- */
+@media (max-width: 992px) {
+
+  .resume-paper {
+    padding: 35px 30px;
+  }
+
+  .resume-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contact-border-style {
+    border: none !important;
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  html[dir="rtl"] .contact-border-style,
+  html[dir="ltr"] .contact-border-style {
+    border: none !important;
+  }
+
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  .resume-paper {
+    padding: 25px 20px;
+  }
+
+  /* Profile + Summary */
+  .integrated-summary {
+    gap: 20px;
+  }
+
+  .profile-img {
+    width: 90px;
+  }
+
+  .summary-text {
+    font-size: 0.9rem;
+    line-height: 2;
+  }
+
+  /* Experience header */
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  html[dir="ltr"] .exp-header {
+    align-items: flex-end;
+  }
+
+  .exp-header .date {
+    font-size: 0.8rem;
+  }
+
+  /* Projects links */
+  .dec {
+    word-break: break-word;
+    font-size: 0.9rem;
+  }
+
+  /* Skills tags spacing */
+  .skill-tags span {
+    display: inline-block;
+    margin-bottom: 6px;
+  }
+
+}
+
+/* --- Small Mobile --- */
+@media (max-width: 480px) {
+
+  .profile-img {
+    width: 75px;
+  }
+
+  .section-title {
+    font-size: 1rem;
+  }
+
+  .section-title::before {
+    height: 1em;
+  }
+
+  .social-links-centered a i {
+    font-size: 1.3rem;
+  }
+
+}
+
+
+.exp{
+  font-size: 15px;
+  font-family: IRANSans;
+  text-align: justify;
+  text-indent: 30px;
+}
